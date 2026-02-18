@@ -32,13 +32,13 @@ import { Badge } from "@/components/ui/badge"
 
 const navigation = [
   { name: "Dashboard", href: "/admin-portal/dashboard", icon: LayoutDashboard },
-  { name: "Live View", href: "/admin-portal/live-view", icon: MapPin },
+  // { name: "Live View", href: "/admin-portal/live-view", icon: MapPin },
   { name: "Jobs", href: "/admin-portal/jobs", icon: Briefcase },
-  { name: "Finance", href: "/admin-portal/finance", icon: DollarSign },
+  // { name: "Finance", href: "/admin-portal/finance", icon: DollarSign },
   { name: "CRM", href: "/admin-portal/crm/contracts", icon: UserCog },
-  { name: "Fleet", href: "/admin-portal/fleet", icon: Truck },
-  { name: "Procurement", href: "/admin-portal/procurement/suppliers", icon: Package },
-  { name: "Reports", href: "/admin-portal/reports", icon: BarChart3 },
+  // { name: "Fleet", href: "/admin-portal/fleet", icon: Truck },
+  // { name: "Procurement", href: "/admin-portal/procurement/suppliers", icon: Package },
+  // { name: "Reports", href: "/admin-portal/reports", icon: BarChart3 },
 ]
 
 export function AdminTopNav() {
